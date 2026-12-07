@@ -1,0 +1,8 @@
+- insert:
+    - id: document-skill-bridge
+      name: dsh-document-skill-bridge
+      config:
+        extraSkills:
+          - officecli
+        replaceDefaults: false
+        quiet: false

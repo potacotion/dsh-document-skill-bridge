@@ -1,0 +1,43 @@
+{
+  "name": "dsh-document-skill-bridge",
+  "version": "0.1.0",
+  "description": "Allow third-party document skills (e.g. officecli) to activate DeepSeek Harness's built-in LibreOffice Kit tools (tool-office / tool-document) without cloning agent presets.",
+  "license": "MIT",
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "cordis.patch.yml",
+    "README.md",
+    "README.zh.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "dsh",
+    "officecli",
+    "tool-office",
+    "tool-document",
+    "office-kit",
+    "cordis"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/potacotion/dsh-document-skill-bridge.git"
+  },
+  "bugs": {
+    "url": "https://github.com/potacotion/dsh-document-skill-bridge/issues"
+  },
+  "homepage": "https://github.com/potacotion/dsh-document-skill-bridge#readme",
+  "dsh": {
+    "bundle": {
+      "patch": "cordis.patch.yml"
+    }
+  }
+}
